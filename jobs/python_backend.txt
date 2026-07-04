@@ -1,0 +1,16 @@
+Python Backend Developer
+
+Required Skills:
+- Python
+- FastAPI
+- SQL
+- Docker
+- Git
+
+Experience:
+3+ years
+
+Responsibilities:
+Develop REST APIs
+Work with databases
+Deploy applications using Docker
